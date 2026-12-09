@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Developmental Tasks of Normal Adolescence | IELTS Reading &amp; Vocabulary</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body { height: 100%; }
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #ffffff;
+        color: #000000;
+        font-size: 15px;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+    }
+
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: #f1f1f1; }
+    ::-webkit-scrollbar-thumb { background: #c1c1c1; }
+    ::-webkit-scrollbar-thumb:hover { background: #a8a8a8; }
+
+    /* ---------- TOP BAR ---------- */
+    .topbar {
+        flex: 0 0 auto;
+        height: 52px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 20px;
+        background: #ffffff;
+        border-bottom: 1px solid #d0d0d0;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 18px; }
+    .logo { font-weight: 700; font-size: 22px; letter-spacing: 1px; color: #d4002a; }
+    .candidate { font-size: 14px; color: #333; }
+    .candidate a { color: #0b57d0; font-weight: 700; text-decoration: none; }
+    .candidate a:hover { text-decoration: underline; }
+
+    .topbar-right { display: flex; align-items: center; gap: 16px; font-size: 14px; }
+    .score { font-weight: 700; border: 1px solid #000; padding: 3px 10px; }
+    .btn-reset {
+        font-family: inherit; font-size: 13px;
+        background: #fff; border: 1px solid #767676; padding: 4px 12px; cursor: pointer;
+    }
+    .btn-reset:hover { background: #f0f0f0; }
+
+    /* ---------- PART BAR ---------- */
+    .part-bar {
+        flex: 0 0 auto;
+        background: #f1f2ec;
+        border-bottom: 1px solid #d0d0d0;
+        padding: 10px 20px;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .part-bar strong { font-size: 15px; }
+
+    /* ---------- MAIN SPLIT ---------- */
+    .dashboard { flex: 1 1 auto; display: flex; min-height: 0; }
+    .reading-panel { width: 50%; overflow-y: auto; padding: 24px 32px 40px; background: #ffffff; }
+    .divider {
+        flex: 0 0 8px;
+        background: #e5e5e5;
+        border-left: 1px solid #d0d0d0;
+        border-right: 1px solid #d0d0d0;
+    }
+    .quiz-panel { width: 50%; overflow-y: auto; padding: 24px 32px 40px; background: #ffffff; }
+
+    .reading-panel h1 { font-size: 20px; font-weight: 700; text-align: center; margin-bottom: 20px; }
+    .reading-panel p { font-size: 15px; line-height: 1.7; margin-bottom: 16px; text-align: left; }
+
+    /* ---------- QUESTIONS ---------- */
+    .q-block { margin-bottom: 36px; }
+    .q-block h2 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .q-instr { font-size: 15px; line-height: 1.6; margin-bottom: 14px; }
+    .q-instr p { margin-bottom: 4px; }
+
+    .notes-box {
+        border: 1px solid #000;
+        padding: 18px 22px;
+        line-height: 2.3;
+        font-size: 15px;
+    }
+    .notes-box h3 { font-size: 16px; font-weight: 700; text-align: center; margin-bottom: 6px; }
+
+    .gap {
+        display: inline-block;
+        width: 110px;
+        height: 26px;
+        padding: 0 4px;
+        margin: 0 3px;
+        border: 1px solid #767676;
+        border-radius: 0;
+        font-family: inherit;
+        font-size: 14px;
+        text-align: center;
+        vertical-align: middle;
+        background: #fff;
+        color: #000;
+    }
+    .gap::placeholder { color: #000; font-weight: 700; }
+    .gap:focus { outline: 2px solid #0b57d0; outline-offset: 0; border-color: #0b57d0; }
+    .gap:disabled { color: #000; background: #fff; }
+    .gap.correct { border: 2px solid #1e8e3e; background: #e9f6ec; }
+    .gap.wrong { border: 2px solid #d4002a; background: #fdecee; }
+
+    /* ---------- GIẢI THÍCH TIẾNG VIỆT ---------- */
+    .exp {
+        display: none;
+        margin-top: 10px;
+        border: 1px solid #d0d0d0;
+        border-left: 4px solid #767676;
+        background: #fafafa;
+        padding: 10px 14px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+    .exp.show { display: block; }
+    .exp.ok { border-left-color: #1e8e3e; }
+    .exp.bad { border-left-color: #d4002a; }
+    .exp .verdict { font-weight: 700; margin-bottom: 6px; }
+    .exp.ok .verdict { color: #1e8e3e; }
+    .exp.bad .verdict { color: #d4002a; }
+    .exp p { margin-bottom: 4px; }
+    .exp .quote {
+        font-style: italic;
+        background: #fff;
+        border: 1px dashed #c8c8c8;
+        padding: 6px 10px;
+        margin: 6px 0;
+    }
+    .exp .tip { color: #6b4e00; background: #fff8e1; padding: 4px 8px; margin-top: 6px; }
+
+    .summary {
+        display: none;
+        border: 2px solid #000;
+        padding: 12px 16px;
+        margin-bottom: 24px;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+    .summary.show { display: block; }
+
+    /* ---------- BOTTOM NAV ---------- */
+    .navbar {
+        flex: 0 0 auto;
+        height: 56px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 0 20px;
+        border-top: 1px solid #d0d0d0;
+        background: #ffffff;
+    }
+    .nav-part { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .nav-part > span { font-weight: 700; margin-right: 8px; font-size: 14px; }
+    .nav-num {
+        width: 28px; height: 28px;
+        font-family: inherit; font-size: 13px;
+        border: 1px solid #767676; background: #fff; cursor: pointer;
+    }
+    .nav-num:hover { border-color: #000; }
+    .nav-num.answered { background: #e5e5e5; border-color: #333; font-weight: 700; }
+    .nav-num.correct { background: #1e8e3e; border-color: #1e8e3e; color: #fff; }
+    .nav-num.wrong { background: #d4002a; border-color: #d4002a; color: #fff; }
+
+    .btn-submit {
+        font-family: inherit; font-size: 14px; font-weight: 700;
+        background: #000; color: #fff; border: 1px solid #000;
+        padding: 8px 18px; cursor: pointer; white-space: nowrap;
+    }
+    .btn-submit:hover { background: #333; }
+    .btn-submit:disabled { background: #a0a0a0; border-color: #a0a0a0; cursor: not-allowed; }
+
+    /* ---------- HIGHLIGHT & NOTES ---------- */
+    mark.hl { background: #ffeb3b; color: inherit; cursor: pointer; padding: 0; }
+    mark.hl.has-note { background: #cfe3ff; border-bottom: 2px solid #0b57d0; }
+    mark.hl.note-end::after { content: "📝"; font-size: 11px; margin-left: 2px; }
+    .hl-menu, .note-pop {
+        position: fixed; display: none; z-index: 1000;
+        background: #fff; border: 1px solid #767676;
+        box-shadow: 0 3px 10px rgba(0,0,0,.2);
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .hl-menu button {
+        display: block; width: 100%; min-width: 120px; text-align: left;
+        padding: 8px 16px; border: none; background: #fff;
+        font: 14px Arial, Helvetica, sans-serif; cursor: pointer;
+    }
+    .hl-menu button:hover { background: #e8eef9; }
+    .hl-menu button + button { border-top: 1px solid #eee; }
+    .note-pop { padding: 10px; width: 270px; }
+    .note-pop .np-title { font-weight: 700; font-size: 13px; margin-bottom: 6px; }
+    .note-pop .np-quote { font-size: 12px; color: #555; font-style: italic; margin-bottom: 6px; max-height: 40px; overflow: hidden; }
+    .note-pop textarea {
+        width: 100%; height: 90px; resize: vertical; padding: 6px;
+        font: 14px Arial, Helvetica, sans-serif; border: 1px solid #767676;
+    }
+    .note-pop .np-actions { display: flex; gap: 6px; justify-content: flex-end; margin-top: 8px; }
+    .note-pop .np-actions button { font: 13px Arial; padding: 4px 12px; border: 1px solid #767676; background: #fff; cursor: pointer; }
+    .note-pop .np-actions .np-save { background: #000; color: #fff; border-color: #000; }
+    .part-bar { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; }
+
+    /* ---------- TỪ VỰNG ---------- */
+    :root { --b1-color: #c99700; --b2-color: #2c9c6e; --c1-color: #d45c8c; --c2-color: #9b59b6; }
+    .legend {
+        position: sticky; top: -24px; z-index: 5;
+        display: flex; flex-wrap: wrap; align-items: center; gap: 14px;
+        background: #fff; border-bottom: 1px solid #e0e0e0;
+        padding: 8px 0; margin: -8px 0 16px; font-size: 13px;
+    }
+    .legend .dot { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+    .legend .dot span { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .v { cursor: pointer; padding: 0 1px; }
+    .v.b1 { background: rgba(201, 151, 0, 0.10); border-bottom: 2px solid var(--b1-color); }
+    .v.b2 { background: rgba(44, 156, 110, 0.10); border-bottom: 2px solid var(--b2-color); }
+    .v.c1 { background: rgba(212, 92, 140, 0.10); border-bottom: 2px solid var(--c1-color); }
+    .v.c2 { background: rgba(155, 89, 182, 0.10); border-bottom: 2px solid var(--c2-color); }
+    .v:has(mark.hl) { background: transparent; }
+    .v mark.hl.has-note { background: #cfe3ff; }
+    .dynamic-tooltip {
+        position: fixed; z-index: 10000; pointer-events: none;
+        background: #222; color: #f5f5f5; padding: 10px 14px;
+        width: 300px; max-width: 85vw; font-size: 13px; line-height: 1.5;
+        box-shadow: 0 6px 18px rgba(0,0,0,.3); font-family: Arial, Helvetica, sans-serif;
+    }
+    .dynamic-tooltip b { color: #ffd54f; display: block; margin-bottom: 3px; font-size: 14px; }
+    .dynamic-tooltip i { color: #bbb; font-size: 12px; }
+    .dynamic-tooltip .synonym { margin-top: 6px; border-top: 1px solid #555; padding-top: 5px; color: #b9e6c9; font-size: 12px; }
+    .dynamic-tooltip .context-note { margin-top: 6px; border-top: 1px solid #555; padding-top: 5px; color: #ffd54f; font-size: 12px; }
+    .vocab-title { font-size: 17px; margin: 28px 0 10px; }
+    .vocab-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .vocab-table th { background: #f1f2ec; border: 1px solid #c8c8c8; padding: 8px; text-align: left; }
+    .vocab-table td { border: 1px solid #d8d8d8; padding: 7px 8px; vertical-align: top; }
+    .vocab-table tr:nth-child(even) td { background: #fafafa; }
+    .level-badge { display: inline-block; padding: 1px 6px; font-size: 11px; font-weight: 700; color: #fff; margin-left: 6px; }
+
+    @media (max-width: 900px) {
+        body { overflow: auto; height: auto; display: block; }
+        .dashboard { flex-direction: column; }
+        .reading-panel, .quiz-panel { width: 100%; padding: 20px; overflow: visible; }
+        .divider { flex: 0 0 8px; border: none; border-top: 1px solid #d0d0d0; border-bottom: 1px solid #d0d0d0; }
+        .topbar { height: auto; flex-wrap: wrap; gap: 8px; padding: 10px 16px; }
+        .navbar { position: sticky; bottom: 0; height: auto; padding: 8px 12px; flex-wrap: wrap; }
+        .candidate { font-size: 13px; }
+    }
+
+    /* ---------- RIÊNG BÀI NÀY ---------- */
+    .reading-panel p .para-letter { font-weight: 700; margin-right: 8px; }
+    .match-wrap { overflow-x: auto; }
+    .match-table { border-collapse: collapse; width: 100%; font-size: 15px; margin-top: 4px; }
+    .match-table th, .match-table td { border: 1px solid #a0a0a0; padding: 7px 4px; text-align: center; vertical-align: middle; }
+    .match-table th { background: #f1f2ec; font-weight: 700; }
+    .match-table td:first-child, .match-table th:first-child { text-align: left; width: 46%; min-width: 200px; line-height: 1.5; padding: 7px 6px; }
+    .match-table td:first-child b { margin-right: 6px; }
+    .match-table td.cell { cursor: pointer; }
+    .match-table td.cell:hover { background: #f6f6f0; }
+    .match-table input { width: 16px; height: 16px; accent-color: #000; cursor: pointer; }
+    .match-table td.is-correct { background: #e9f6ec; outline: 2px solid #1e8e3e; outline-offset: -2px; }
+    .match-table td.is-wrong { background: #fdecee; }
+    .exp-title { font-weight: 700; font-size: 16px; margin: 20px 0 6px; display: none; }
+    .exp-title.show { display: block; }
+
+    .mc-question { font-size: 15px; line-height: 1.6; margin-bottom: 10px; }
+    .mc-options { display: flex; flex-direction: column; gap: 2px; }
+    .mc-options label {
+        display: flex; align-items: flex-start; gap: 10px;
+        padding: 5px 8px; font-size: 15px; line-height: 1.5; cursor: pointer; width: fit-content;
+    }
+    .mc-options label:hover { background: #f1f2ec; }
+    .mc-options input { width: 16px; height: 16px; margin-top: 3px; accent-color: #000; flex-shrink: 0; }
+    .mc-options label b { min-width: 14px; }
+    .mc-options label.is-correct { background: #e9f6ec; font-weight: 700; }
+    .mc-options label.is-wrong { background: #fdecee; text-decoration: line-through; }
+    .opt-list { margin: 6px 0 0 0; padding-left: 0; list-style: none; }
+    .opt-list li { margin-bottom: 4px; }
+    .tfng-key { margin: 10px 0 0; border-collapse: collapse; }
+    .tfng-key td { padding: 2px 14px 2px 0; vertical-align: top; }
+    .tf-item { margin-bottom: 20px; }
+    .tf-item.active { background: #fbfbf6; }
+    .tf-stmt { font-size: 15px; line-height: 1.6; margin-bottom: 6px; }
+    .tf-stmt b { margin-right: 6px; }
+    .tf-options { display: flex; flex-direction: column; gap: 2px; padding-left: 22px; }
+    .tf-options label { display: flex; align-items: center; gap: 8px; font-size: 15px; cursor: pointer; padding: 3px 6px; width: fit-content; }
+    .tf-options label:hover { background: #f1f2ec; }
+    .tf-options input { width: 16px; height: 16px; accent-color: #000; }
+    .tf-options label.is-correct { background: #e9f6ec; font-weight: 700; }
+    .tf-options label.is-wrong { background: #fdecee; text-decoration: line-through; }
+    .people-box { border: 1px solid #000; padding: 10px 16px; margin-bottom: 14px; line-height: 1.9; width: fit-content; min-width: 260px; }
+    .people-box h3 { font-size: 15px; font-weight: 700; margin-bottom: 2px; }
+    .sent-item { font-size: 15px; line-height: 2.1; margin-bottom: 10px; }
+    .sent-item b { margin-right: 8px; }
+    .reading-panel p.subtitle { text-align: center; font-style: italic; margin-bottom: 20px; }
+    .reading-panel p.subhead { font-weight: 700; margin: 18px 0 6px; }
+    .reading-panel p.footnote { font-size: 13px; color: #555; }
+    .toast {
+        position: fixed; left: 50%; bottom: 72px; transform: translateX(-50%);
+        background: #222; color: #fff; padding: 8px 16px; font-size: 14px; z-index: 2000;
+        display: none;
+    }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="topbar-left">
+        <span class="logo">IELTS</span>
+        <span class="candidate"><a href="https://www.facebook.com/nvtielts/" target="_blank" rel="noopener">Nguyễn Văn Thắng</a></span>
+    </div>
+    <div class="topbar-right">
+        <span class="score" id="scoreDisplay">0 / 13</span>
+        <button class="btn-reset" id="resetQuizBtn">Làm lại</button>
+    </div>
+</header>
+
+<div class="part-bar">
+    <div><strong>Part 1</strong><br>Read the text and answer questions 1–13.</div>
+</div>
+
+<main class="dashboard">
+    <section class="reading-panel">
+        <h1>Developmental tasks of normal adolescence</h1>
+
+        <div class="legend">
+            <span class="dot"><span style="background: var(--b1-color);"></span>B1</span>
+            <span class="dot"><span style="background: var(--b2-color);"></span>B2</span>
+            <span class="dot"><span style="background: var(--c1-color);"></span>C1</span>
+            <span class="dot"><span style="background: var(--c2-color);"></span>C2</span>
+        </div>
+
+        <p>Some years ago, Professor Robert Havighurst of the University of Chicago, USA, <span class="v b2" data-word="propose">proposed</span> that stages in human development can best be thought of <span class="v b2" data-word="in terms of">in terms of</span> the developmental 'tasks' that are part of the normal <span class="v b2" data-word="transition">transition</span>. He <span class="v b2" data-word="identified">identified</span> ten developmental tasks <span class="v b2" data-word="associated with">associated with</span> the <span class="v b2" data-word="adolescent">adolescent</span> <span class="v b2" data-word="transition">transition</span>. Each of the Havighurst tasks can also be seen as elements of the overall sense of self that adolescents carry with them as they move towards young adulthood. Adolescents do not <span class="v b2" data-word="progress">progress</span> through these multiple tasks <span class="v b2" data-word="separately">separately</span>; at any given time they may be dealing with several.</p>
+        <p class="subhead">Adjusting to a new physical sense of self</p>
+        <p>At no other time does an individual <span class="v b2" data-word="undergo">undergo</span> such <span class="v c1" data-word="profound">profound</span> physical changes as during early <span class="v b2" data-word="adolescence">adolescence</span>. <span class="v b2" data-word="puberty">Puberty</span> is <span class="v b2" data-word="marked">marked</span> by sudden <span class="v b2" data-word="rapid">rapid</span> growth in height and weight. Also, the young person experiences the <span class="v c1" data-word="emergence">emergence</span> and <span class="v c1" data-word="accentuation">accentuation</span> of physical <span class="v b2" data-word="trait">traits</span>. The effect is that mid-adolescents are body-<span class="v b2" data-word="conscious">conscious</span>, and their concerns are directed towards their opposite-sexed peers.</p>
+        <p class="subhead">Adjusting to new intellectual abilities</p>
+        <p>In addition to a sudden <span class="v b2" data-word="spurt">spurt</span> in physical growth, adolescents experience a sudden increase in their ability to think about their world. Before adolescence, children's thinking is <span class="v b2" data-word="dominated">dominated</span> by a <span class="v b2" data-word="concrete">concrete</span> example; their thinking is <span class="v b2" data-word="constrained">constrained</span> to what is real and physical. During adolescence, young people begin to recognise and understand <span class="v b2" data-word="abstract">abstractions</span>. The growth in ability to deal with abstractions <span class="v b2" data-word="accelerate">accelerates</span> during the middle stages of adolescence.</p>
+        <p class="subhead">Adjusting to increased <span class="v c1" data-word="cognitive">cognitive</span> demands at school</p>
+        <p>Adults see high school in part as a place where adolescents prepare for adult roles. School <span class="v c1" data-word="curricula">curricula</span> are frequently <span class="v b2" data-word="dominate">dominated</span> by the inclusion of more <span class="v b2" data-word="abstract">abstract</span>, demanding material, <span class="v b2" data-word="regardless of">regardless of</span> whether the adolescents have achieved formal thought. Since not all adolescents make the <span class="v b2" data-word="intellectual">intellectual</span> transition at the same rate, demands for abstract thinking <span class="v b2" data-word="prior to">prior to</span> the achievement of that ability may be <span class="v b2" data-word="frustrating">frustrating</span>.</p>
+        <p class="subhead">Adopting a personal value system</p>
+        <p>During adolescence, as teens develop increasingly complex knowledge systems, they also <span class="v b2" data-word="adopt">adopt</span> an <span class="v b2" data-word="integrated">integrated</span> set of values and <span class="v b2" data-word="morals">morals</span>. <span class="v b2" data-word="Eventually">Eventually</span> the adolescent must assess the parent's values as they come into conflict with values expressed by peers. To <span class="v c1" data-word="reconcile">reconcile</span> differences, the adolescent restructures those beliefs into <span class="v c1" data-word="a personal ideology">a personal ideology</span>.</p>
+        <p class="subhead">Developing expanded <span class="v b2" data-word="verbal">verbal</span> skills &amp; adult <span class="v c1" data-word="vocational">vocational</span> goals</p>
+        <p>Their limited language of childhood is no longer <span class="v b2" data-word="adequate">adequate</span>. As their <span class="v b2" data-word="conceptual development">conceptual development</span> may <span class="v c1" data-word="outstrip">outstrip</span> their <span class="v b2" data-word="verbal">verbal</span> development, adolescents may appear less <span class="v b2" data-word="competent">competent</span> than they really are. As part of establishing identity, mid-adolescents must identify, at least at a preliminary level, what their adult vocational goals are and how they intend to achieve them.</p>
+        <p class="subhead">Personal sense of identity &amp; emotional independence</p>
+        <p><span class="v b2" data-word="prior to">Prior to</span> adolescence, one's identity is an extension of one's parents' identity. During the early adolescent years a young person begins to recognise their uniqueness and to establish themselves as separate individuals, independent of their parents. Yet, to be an adult implies <span class="v c1" data-word="autonomy">autonomy</span>. In an <span class="v b2" data-word="attempt">attempt</span> to <span class="v b2" data-word="assert">assert</span> their need for independence, adolescents may respond with what appears to be <span class="v c1" data-word="hostility">hostility</span>.</p>
+        <p class="subhead">Stable peer relationships &amp; impulse control</p>
+        <p>Although peer interaction is not unique to adolescence, it hits a peak of importance during early adolescence. Early adolescence is also a period of intense <span class="v c1" data-word="conformity to">conformity to</span> peers. 'Fitting in', not being different, and being accepted seem <span class="v b2" data-word="pressing">pressing</span>. The degree to which an adolescent is able to make friends and have an accepting peer group, though, is a major indicator of how well the adolescent will adjust in other areas of social and psychological development. By late adolescence or early adulthood the need for <span class="v b2" data-word="peer approval">peer approval</span> has <span class="v b2" data-word="diminished">diminished</span>. Additionally, risky behaviours are sufficiently <span class="v c1" data-word="pervasive">pervasive</span> among adolescents to suggest that risk-taking may be a normal developmental process of middle adolescence. Gradually adolescents develop behavioural self-controls.</p>
+
+        <h2 class="vocab-title">Vocabulary</h2>
+        <table class="vocab-table" id="vocab-table">
+            <thead><tr><th>Word</th><th>IPA</th><th>Meaning</th><th>Synonym(s)</th></tr></thead>
+            <tbody id="vocab-table-body"></tbody>
+        </table>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="quiz-panel" id="quizPanel">
+        <div class="summary" id="summary"></div>
+        <div id="quiz-container"></div>
+    </section>
+</main>
+
+<footer class="navbar">
+    <div class="nav-part" id="navPart"><span>Part 1</span></div>
+    <button class="btn-submit" id="navSubmitBtn">Nộp bài</button>
+</footer>
+
+<div class="toast" id="toast"></div>
+<div class="hl-menu" id="hlMenu"></div>
+<div class="note-pop" id="notePop">
+    <div class="np-title">Notes</div>
+    <div class="np-quote" id="npQuote"></div>
+    <textarea id="npText" placeholder="Ghi chú của bạn..."></textarea>
+    <div class="np-actions">
+        <button id="npDelete">Delete</button>
+        <button id="npCancel">Cancel</button>
+        <button class="np-save" id="npSave">Save</button>
+    </div>
+</div>
+
+<script>
+    // ---------- ĐÁP ÁN ----------
+    const CORRECT = {
+        q1: "B", q2: "B", q3: "A", q4: "A", q5: "C", q6: "B",
+        q7: "A", q8: "C", q9: "E", q10: "D",
+        q11: "FALSE", q12: "TRUE", q13: "TRUE"
+    };
+    const ANS_DISPLAY = {};
+    const STAGES = { A: "early adolescence", B: "middle adolescence", C: "late adolescence" };
+    const ENDINGS = {
+        A: "reflects an adolescent's emerging self-perception.",
+        B: "cannot solve a problem without an example.",
+        C: "is designed to become more challenging.",
+        D: "formulates a personal set of moral beliefs and values.",
+        E: "vary according to the individual."
+    };
+    const stageItems = [
+        { num: 1, text: "becoming interested in people of the other gender" },
+        { num: 2, text: "beginning to choose a future career" },
+        { num: 3, text: "needing to feel the same as one's friends" },
+        { num: 4, text: "beginning to form a self-image separate from the family context" },
+        { num: 5, text: "having less need for the good opinion of friends" },
+        { num: 6, text: "exposing oneself to dangers" }
+    ];
+    const endingItems = [
+        { num: 7, text: "Havighurst proposed a set of tasks which" },
+        { num: 8, text: "A course of study at high school" },
+        { num: 9, text: "The speed of development of thinking ability during adolescence" },
+        { num: 10, text: "Adolescence is a time when the young person" }
+    ];
+    const tfStatements = {
+        11: "Most pre-adolescent children are capable of abstract thought.",
+        12: "Adolescents' 'limited skills' with words may give a false impression of their abilities.",
+        13: "Whether or not an adolescent is accepted by their age-group is an important clue to other aspects of their social adjustment."
+    };
+
+    // ---------- GIẢI THÍCH TIẾNG VIỆT ----------
+    const explanations = {
+        1: {
+            kw: "becoming <b>interested in people of the other gender</b>",
+            loc: "Mục \"Adjusting to a new physical sense of self\", câu cuối",
+            quote: "The effect is that <b>mid-adolescents</b> are body-conscious, and <b>their concerns are directed towards their opposite-sexed peers</b>.",
+            vi: "\"interested in people of the other gender\" ứng với \"concerns are directed towards their opposite-sexed peers\" (mối quan tâm hướng về bạn khác giới). Giai đoạn được nêu là \"mid-adolescents\", tức tuổi vị thành niên giữa. Đáp án: <b>B</b> (middle adolescence).",
+            tip: "Đầu mục này có \"early adolescence\" (thay đổi thể chất mạnh nhất), nhưng câu nói về việc quan tâm tới bạn khác giới lại gắn với \"mid-adolescents\". Phải đọc tới đúng chủ ngữ của câu."
+        },
+        2: {
+            kw: "beginning to <b>choose a future career</b>",
+            loc: "Mục \"Developing expanded verbal skills & adult vocational goals\", câu cuối",
+            quote: "As part of establishing identity, <b>mid-adolescents must identify, at least at a preliminary level, what their adult vocational goals are</b> and how they intend to achieve them.",
+            vi: "\"choose a future career\" ứng với \"identify ... their adult vocational goals\" (xác định mục tiêu nghề nghiệp khi trưởng thành). \"beginning to\" = \"at least at a preliminary level\" (ít nhất ở mức ban đầu). Giai đoạn là \"mid-adolescents\". Đáp án: <b>B</b>.",
+            tip: "\"vocational\" (thuộc về nghề nghiệp) = \"career\". Đây là cặp từ hay gặp."
+        },
+        3: {
+            kw: "<b>needing to feel the same as one's friends</b>",
+            loc: "Mục \"Stable peer relationships & impulse control\", câu 2 và câu 3",
+            quote: "<b>Early adolescence is also a period of intense conformity to peers.</b> 'Fitting in', not being different, and being accepted seem pressing.",
+            vi: "\"feel the same as one's friends\" ứng với \"conformity to peers\" (hòa theo bạn bè), \"Fitting in, not being different\" (hòa nhập, không khác biệt). \"needing\" ứng với \"pressing\" (cấp thiết). Giai đoạn là \"Early adolescence\". Đáp án: <b>A</b>.",
+            tip: "Cùng mục này nói nhu cầu được bạn bè chấp nhận giảm đi \"by late adolescence\". Đó là đáp án câu 5, đừng lẫn hai ý."
+        },
+        4: {
+            kw: "beginning to form a <b>self-image separate from the family</b> context",
+            loc: "Mục \"Personal sense of identity & emotional independence\", câu 2",
+            quote: "<b>During the early adolescent years</b> a young person begins to recognise their uniqueness and to <b>establish themselves as separate individuals, independent of their parents</b>.",
+            vi: "\"form a self-image\" ứng với \"recognise their uniqueness\" (nhận ra sự riêng biệt của mình). \"separate from the family context\" = \"separate individuals, independent of their parents\". Giai đoạn là \"early adolescent years\". Đáp án: <b>A</b>.",
+            tip: "Câu trước nói trước tuổi vị thành niên, bản sắc chỉ là phần mở rộng của bố mẹ. Đến giai đoạn đầu tuổi vị thành niên thì trẻ mới bắt đầu tách ra."
+        },
+        5: {
+            kw: "having <b>less need for the good opinion of friends</b>",
+            loc: "Mục \"Stable peer relationships & impulse control\", câu 5",
+            quote: "<b>By late adolescence</b> or early adulthood <b>the need for peer approval has diminished</b>.",
+            vi: "\"the good opinion of friends\" = \"peer approval\" (sự tán thành của bạn bè). \"less need\" = \"need ... has diminished\" (nhu cầu đã giảm). Giai đoạn là \"late adolescence\". Đáp án: <b>C</b>.",
+            tip: "Ý này đối lập trực tiếp với câu 3 (A): đầu tuổi vị thành niên rất cần hòa đồng, cuối tuổi vị thành niên thì nhu cầu này giảm đi."
+        },
+        6: {
+            kw: "<b>exposing oneself to dangers</b>",
+            loc: "Mục \"Stable peer relationships & impulse control\", câu 6",
+            quote: "Additionally, <b>risky behaviours</b> are sufficiently pervasive among adolescents to suggest that <b>risk-taking may be a normal developmental process of middle adolescence</b>.",
+            vi: "\"exposing oneself to dangers\" (tự đặt mình vào nguy hiểm) = \"risky behaviours\", \"risk-taking\" (chấp nhận rủi ro). Giai đoạn là \"middle adolescence\". Đáp án: <b>B</b>.",
+            tip: "Cụm \"middle adolescence\" nằm ở cuối câu dài. Hãy đọc hết câu trước khi chọn."
+        },
+        7: {
+            kw: "Havighurst proposed a set of <b>tasks</b> which ...",
+            loc: "Đoạn mở đầu, câu 3",
+            quote: "<b>Each of the Havighurst tasks can also be seen as elements of the overall sense of self</b> that adolescents carry with them as they move towards young adulthood.",
+            vi: "Các nhiệm vụ của Havighurst là \"elements of the overall sense of self\" (những thành phần của nhận thức về bản thân), khớp với \"reflects an adolescent's emerging self-perception\" (phản ánh nhận thức về bản thân đang hình thành). Đáp án: <b>A</b>.",
+            tip: "\"sense of self\" = \"self-perception\". Chữ \"emerging\" (đang hình thành) ứng với việc thanh thiếu niên đang \"move towards young adulthood\"."
+        },
+        8: {
+            kw: "A <b>course of study</b> at high school ...",
+            loc: "Mục \"Adjusting to increased cognitive demands at school\", câu 2",
+            quote: "<b>School curricula are frequently dominated by the inclusion of more abstract, demanding material</b>, regardless of whether the adolescents have achieved formal thought.",
+            vi: "\"A course of study\" = \"School curricula\" (chương trình học). \"is designed to become more challenging\" ứng với \"more abstract, demanding material\" (nội dung trừu tượng và khó hơn). Đáp án: <b>C</b>.",
+            tip: "B (cannot solve without an example) là bẫy: ý \"concrete example\" thuộc về trẻ <b>trước</b> tuổi vị thành niên, không nói về chương trình học."
+        },
+        9: {
+            kw: "The <b>speed of development</b> of thinking ability ...",
+            loc: "Mục \"Adjusting to increased cognitive demands at school\", câu cuối",
+            quote: "Since <b>not all adolescents make the intellectual transition at the same rate</b>, demands for abstract thinking prior to the achievement of that ability may be frustrating.",
+            vi: "\"The speed of development of thinking ability\" = \"the intellectual transition ... rate\" (tốc độ chuyển tiếp về trí tuệ). \"not all ... at the same rate\" nghĩa là mỗi người một khác, tức \"vary according to the individual\". Đáp án: <b>E</b>.",
+            tip: "Cụm phủ định \"not all ... at the same rate\" (không phải ai cũng cùng tốc độ) là cách nói khác của \"vary according to the individual\" (khác nhau tùy từng người)."
+        },
+        10: {
+            kw: "Adolescence is a time when the young person ...",
+            loc: "Mục \"Adopting a personal value system\", câu 1 và câu cuối",
+            quote: "During adolescence, as teens develop increasingly complex knowledge systems, they also <b>adopt an integrated set of values and morals</b>. ... To reconcile differences, <b>the adolescent restructures those beliefs into a personal ideology</b>.",
+            vi: "\"formulates a personal set of moral beliefs and values\" (hình thành hệ thống niềm tin đạo đức và giá trị riêng) ứng với \"adopt an integrated set of values and morals\" và \"restructures those beliefs into a personal ideology\". Đáp án: <b>D</b>.",
+            tip: "\"personal ideology\" (hệ tư tưởng cá nhân) = \"personal set of ... beliefs\"."
+        },
+        11: {
+            kw: "Most <b>pre-adolescent children</b> are <b>capable of abstract thought</b>.",
+            loc: "Mục \"Adjusting to new intellectual abilities\", câu 2 và câu 3",
+            quote: "<b>Before adolescence</b>, children's thinking is dominated by a concrete example; <b>their thinking is constrained to what is real and physical</b>. <b>During adolescence</b>, young people begin to recognise and understand abstractions.",
+            vi: "\"pre-adolescent children\" = \"Before adolescence\". Bài nói tư duy của trẻ trước tuổi vị thành niên bị giới hạn ở những gì thật và hữu hình; phải đến tuổi vị thành niên mới bắt đầu hiểu khái niệm trừu tượng. Vậy trẻ trước tuổi vị thành niên <b>không</b> có khả năng tư duy trừu tượng. Đáp án: <b>FALSE</b>.",
+            tip: "\"concrete\" (cụ thể) là từ trái nghĩa của \"abstract\" (trừu tượng). Gặp cặp trái nghĩa như vậy thường là dấu hiệu của FALSE."
+        },
+        12: {
+            kw: "Adolescents' <b>'limited skills' with words</b> may give a <b>false impression</b> of their abilities.",
+            loc: "Mục \"Developing expanded verbal skills & adult vocational goals\", câu 1 và câu 2",
+            quote: "Their limited language of childhood is no longer adequate. As their conceptual development may outstrip their <b>verbal development</b>, <b>adolescents may appear less competent than they really are</b>.",
+            vi: "\"limited skills with words\" = \"limited language\", \"verbal development\" chậm hơn tư duy. \"give a false impression of their abilities\" = \"appear less competent than they really are\" (trông kém năng lực hơn thực tế). Đáp án: <b>TRUE</b>.",
+            tip: "\"appear ... than they really are\" nghĩa là vẻ bề ngoài khác thực tế, tức \"false impression\"."
+        },
+        13: {
+            kw: "Whether or not an adolescent is <b>accepted by their age-group</b> is an <b>important clue</b> to other aspects of their <b>social adjustment</b>.",
+            loc: "Mục \"Stable peer relationships & impulse control\", câu 4",
+            quote: "<b>The degree to which an adolescent is able to make friends and have an accepting peer group</b>, though, <b>is a major indicator of how well the adolescent will adjust in other areas of social and psychological development</b>.",
+            vi: "\"accepted by their age-group\" = \"have an accepting peer group\" (có nhóm bạn đồng trang lứa chấp nhận mình). \"an important clue\" = \"a major indicator\" (chỉ báo quan trọng). \"other aspects of their social adjustment\" = \"how well the adolescent will adjust in other areas of social ... development\". Đáp án: <b>TRUE</b>.",
+            tip: "\"clue\" và \"indicator\" là cặp đồng nghĩa: đều là dấu hiệu giúp dự đoán điều khác."
+        }
+    };
+
+    // ---------- TRẠNG THÁI ----------
+    const FIRST = 1, LAST = 13, TOTAL = 13;
+    const emptyUser = () => { const u = {}; for (let n = FIRST; n <= LAST; n++) u[`q${n}`] = ""; return u; };
+    let user = emptyUser();
+    let submitted = false;
+
+    const kindOf = n => n <= 6 ? 'stage' : (n <= 10 ? 'ending' : 'tf');
+    const norm = s => (s || '').trim().toLowerCase().replace(/\s+/g, ' ').replace(/[.,;:!?'"’]/g, '');
+    const esc = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+    function isCorrect(n) {
+        if (kindOf(n) === 'gap') return CORRECT[`q${n}`].includes(norm(user[`q${n}`]));
+        return user[`q${n}`] === CORRECT[`q${n}`];
+    }
+    const isAnswered = n => !!norm(user[`q${n}`]);
+
+    function toast(msg) {
+        const t = document.getElementById('toast');
+        t.textContent = msg; t.style.display = 'block';
+        clearTimeout(t._h); t._h = setTimeout(() => t.style.display = 'none', 2000);
+    }
+
+    function ansLabel(n, v) {
+        if (!v) return "(bỏ trống)";
+        if (kindOf(n) === 'stage') return `${v}. ${STAGES[v]}`;
+        if (kindOf(n) === 'ending') return `${v}. ${ENDINGS[v]}`;
+        return esc(v);
+    }
+
+    function expHtml(n) {
+        const e = explanations[n];
+        const ok = isCorrect(n);
+        const key = CORRECT['q' + n];
+        const ans = ANS_DISPLAY[n] || (Array.isArray(key) ? key[0] : key);
+        let html = `
+            <div class="verdict">${ok ? '✓ Đúng' : '✗ Sai'} | Câu ${n}: Bạn trả lời: <u>${ansLabel(n, user['q' + n])}</u> | Đáp án: <u>${ansLabel(n, ans)}</u></div>
+            <p><b>🔑 Từ khóa:</b> ${e.kw}</p>
+            <p><b>📍 Vị trí:</b> ${e.loc}</p>
+            <div class="quote">${e.quote}</div>
+            <p><b>📖 Giải thích:</b> ${e.vi}</p>`;
+        if (e.opts) html += `
+            <p><b>Phân tích từng phương án:</b></p>
+            <ul class="opt-list">
+                ${Object.entries(e.opts).map(([L, why]) => `<li>${L === key ? '✅' : '❌'} <b>${L}</b>: ${why}</li>`).join('')}
+            </ul>`;
+        if (e.tip) html += `<div class="tip">💡 <b>Mẹo:</b> ${e.tip}</div>`;
+        return html;
+    }
+
+    const gapInput = n => `<input type="text" class="gap" id="q-${n}" data-q="${n}" placeholder="${n}" autocomplete="off" spellcheck="false" value="${esc(user['q' + n])}" ${submitted ? 'disabled' : ''}>`;
+
+    function matchTable(items, letters, dis) {
+        return `
+            <div class="match-wrap">
+            <table class="match-table">
+                <thead><tr><th></th>${letters.map(L => `<th>${L}</th>`).join('')}</tr></thead>
+                <tbody>
+                ${items.map(it => `
+                    <tr id="q-${it.num}">
+                        <td><b>${it.num}</b>${it.text}</td>
+                        ${letters.map(L => `<td class="cell" data-q="${it.num}" data-val="${L}"><input type="radio" name="q${it.num}" value="${L}" aria-label="${it.num} ${L}" ${user['q' + it.num] === L ? 'checked' : ''} ${dis}></td>`).join('')}
+                    </tr>`).join('')}
+                </tbody>
+            </table>
+            </div>`;
+    }
+
+    function renderQuiz() {
+        const dis = submitted ? 'disabled' : '';
+        let html = `
+        <div class="q-block" id="block-stage">
+            <h2>Questions 1–6</h2>
+            <div class="q-instr">
+                <p>Classify the following descriptions as relating to</p>
+                <div class="people-box">
+                    ${Object.entries(STAGES).map(([L, t]) => `<div><b>${L}</b>&nbsp;&nbsp;${t}</div>`).join('')}
+                </div>
+                <p>Write the correct letter, <b>A</b>, <b>B</b> or <b>C</b>, in boxes 1–6 on your answer sheet.</p>
+            </div>
+            ${matchTable(stageItems, Object.keys(STAGES), dis)}
+            <div class="exp-title" id="stageExpTitle">Giải thích chi tiết câu 1–6</div>
+            ${stageItems.map(it => `<div class="exp" id="exp-${it.num}"></div>`).join('')}
+        </div>
+
+        <div class="q-block" id="block-ending">
+            <h2>Questions 7–10</h2>
+            <div class="q-instr">
+                <p>Complete each sentence with the correct ending, <b>A–E</b>, below.</p>
+                <p>Write the correct letter, <b>A–E</b>, in boxes 7–10 on your answer sheet.</p>
+            </div>
+            <div class="people-box">
+                ${Object.entries(ENDINGS).map(([L, t]) => `<div><b>${L}</b>&nbsp;&nbsp;${t}</div>`).join('')}
+            </div>
+            ${matchTable(endingItems.map(it => ({ num: it.num, text: it.text + ' …' })), Object.keys(ENDINGS), dis)}
+            <div class="exp-title" id="endingExpTitle">Giải thích chi tiết câu 7–10</div>
+            ${endingItems.map(it => `<div class="exp" id="exp-${it.num}"></div>`).join('')}
+        </div>
+
+        <div class="q-block" id="block-tf">
+            <h2>Questions 11–13</h2>
+            <div class="q-instr">
+                <p>Do the following statements agree with the information given in the Reading Passage?</p>
+                <p>In boxes 11–13 on your answer sheet, write</p>
+                <table class="tfng-key">
+                    <tr><td><b>TRUE</b></td><td>if the statement agrees with the information</td></tr>
+                    <tr><td><b>FALSE</b></td><td>if the statement contradicts the information</td></tr>
+                    <tr><td><b>NOT GIVEN</b></td><td>if there is no information on this</td></tr>
+                </table>
+            </div>`;
+        for (let n = 11; n <= 13; n++) {
+            const sel = user[`q${n}`];
+            html += `
+            <div class="tf-item" id="q-${n}">
+                <div class="tf-stmt"><b>${n}</b>${tfStatements[n]}</div>
+                <div class="tf-options">
+                    ${["TRUE", "FALSE", "NOT GIVEN"].map(v => `
+                    <label data-val="${v}"><input type="radio" name="q${n}" value="${v}" ${sel === v ? 'checked' : ''} ${dis}> ${v}</label>`).join('')}
+                </div>
+                <div class="exp" id="exp-${n}"></div>
+            </div>`;
+        }
+        html += `</div>`;
+        html += `<button class="btn-submit" id="submitQuizBtn" style="width:100%;padding:12px" ${dis}>Nộp bài và xem giải thích</button>`;
+
+        document.getElementById('quiz-container').innerHTML = html;
+
+        for (let n = 1; n <= 13; n++) {
+            document.querySelectorAll(`input[name="q${n}"]`).forEach(r => r.addEventListener('change', e => {
+                if (e.target.checked) user[`q${n}`] = e.target.value;
+                updateNav();
+            }));
+        }
+        document.querySelectorAll('.match-table td.cell').forEach(td => td.addEventListener('click', e => {
+            if (submitted || e.target.tagName === 'INPUT' || !getSelection().isCollapsed) return;
+            const r = td.querySelector('input'); r.checked = true; r.dispatchEvent(new Event('change'));
+        }));
+        document.getElementById('submitQuizBtn').addEventListener('click', evaluateQuiz);
+        updateNav();
+    }
+
+    function buildNav() {
+        const nav = document.getElementById('navPart');
+        let h = `<span>Part 1</span>`;
+        for (let n = FIRST; n <= LAST; n++) h += `<button class="nav-num" id="nav-${n}" data-q="${n}">${n}</button>`;
+        nav.innerHTML = h;
+        nav.querySelectorAll('.nav-num').forEach(b => b.addEventListener('click', () => {
+            const n = +b.dataset.q;
+            const target = document.getElementById(`q-${n}`);
+            if (!target) return;
+            target.scrollIntoView({ behavior: 'smooth', block: n === 40 ? 'start' : 'center' });
+            if (kindOf(n) === 'gap' && !submitted) setTimeout(() => target.focus({ preventScroll: true }), 300);
+        }));
+    }
+
+    function updateNav() {
+        for (let n = FIRST; n <= LAST; n++) {
+            const b = document.getElementById(`nav-${n}`);
+            b.className = 'nav-num';
+            if (submitted) b.classList.add(isCorrect(n) ? 'correct' : 'wrong');
+            else if (isAnswered(n)) b.classList.add('answered');
+        }
+    }
+
+    function evaluateQuiz() {
+        if (submitted) return;
+        let blanks = 0;
+        for (let n = FIRST; n <= LAST; n++) if (!isAnswered(n)) blanks++;
+        if (blanks > 0 && !confirm(`Bạn còn ${blanks} câu chưa trả lời. Vẫn nộp bài?`)) return;
+
+        submitted = true;
+        let score = 0;
+        for (let n = FIRST; n <= LAST; n++) {
+            const ok = isCorrect(n);
+            if (ok) score++;
+            const box = document.getElementById(`exp-${n}`);
+            box.innerHTML = expHtml(n);
+            box.className = `exp show ${ok ? 'ok' : 'bad'}`;
+            const k = kindOf(n);
+            if (k === 'tf') {
+                document.querySelectorAll(`#q-${n} label`).forEach(l => {
+                    if (l.dataset.val === CORRECT['q' + n]) l.classList.add('is-correct');
+                    else if (l.dataset.val === user['q' + n]) l.classList.add('is-wrong');
+                });
+            } else {
+                document.querySelectorAll(`#q-${n} td.cell`).forEach(td => {
+                    if (td.dataset.val === CORRECT['q' + n]) td.classList.add('is-correct');
+                    else if (td.dataset.val === user['q' + n]) td.classList.add('is-wrong');
+                });
+            }
+        }
+        ['stageExpTitle', 'endingExpTitle'].forEach(id => document.getElementById(id).classList.add('show'));
+
+        document.querySelectorAll('.quiz-panel input').forEach(el => el.disabled = true);
+        document.getElementById('submitQuizBtn').disabled = true;
+        document.getElementById('navSubmitBtn').disabled = true;
+        document.getElementById('scoreDisplay').innerText = `${score} / ${TOTAL}`;
+
+        const summary = document.getElementById('summary');
+        summary.innerHTML = `<b>Kết quả: ${score}/${TOTAL} câu đúng.</b>`;
+        summary.classList.add('show');
+        document.getElementById('quizPanel').scrollTo({ top: 0, behavior: 'smooth' });
+        updateNav();
+    }
+
+    function resetAll() {
+        clearAllHighlights();
+        submitted = false;
+        user = emptyUser();
+        document.getElementById('scoreDisplay').innerText = `0 / ${TOTAL}`;
+        document.getElementById('summary').classList.remove('show');
+        document.getElementById('navSubmitBtn').disabled = false;
+        renderQuiz();
+        document.getElementById('quizPanel').scrollTo({ top: 0 });
+    }
+
+
+    // ---------- HIGHLIGHT & NOTES (giống IELTS trên máy tính) ----------
+    const hl = { notes: {}, seq: 0 };
+    const hlMenu = document.getElementById('hlMenu');
+    const notePop = document.getElementById('notePop');
+    let pendingRange = null, activeId = null, noteId = null;
+
+    function hlRoot(node) {
+        const el = node && (node.nodeType === 1 ? node : node.parentElement);
+        if (!el || el.closest('input, textarea, button, .hl-menu, .note-pop, .navbar, .topbar')) return null;
+        return el.closest('.reading-panel, .quiz-panel');
+    }
+
+    function wrapRange(range, id) {
+        let root = range.commonAncestorContainer;
+        if (root.nodeType !== 1) root = root.parentNode;
+        const nodes = [];
+        const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+            acceptNode: n => (range.intersectsNode(n) && n.nodeValue.trim() &&
+                !n.parentElement.closest('input, textarea, button, script, style'))
+                ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT
+        });
+        while (walker.nextNode()) nodes.push(walker.currentNode);
+        if (root.nodeType === 3 && range.intersectsNode(root)) nodes.push(root);
+        let made = 0;
+        nodes.forEach(n => {
+            const start = n === range.startContainer ? range.startOffset : 0;
+            const end = n === range.endContainer ? range.endOffset : n.length;
+            if (start >= end) return;
+            if (end < n.length) n.splitText(end);
+            const target = start > 0 ? n.splitText(start) : n;
+            if (!target.nodeValue.trim()) return;
+            const m = document.createElement('mark');
+            m.className = 'hl';
+            m.dataset.id = id;
+            target.parentNode.insertBefore(m, target);
+            m.appendChild(target);
+            made++;
+        });
+        return made;
+    }
+
+    const marksOf = id => document.querySelectorAll(`mark.hl[data-id="${id}"]`);
+
+    function unwrap(id) {
+        marksOf(id).forEach(m => {
+            const p = m.parentNode;
+            while (m.firstChild) p.insertBefore(m.firstChild, m);
+            p.removeChild(m);
+            p.normalize();
+        });
+        delete hl.notes[id];
+    }
+
+    function clearAllHighlights() {
+        [...new Set([...document.querySelectorAll('mark.hl')].map(m => m.dataset.id))].forEach(unwrap);
+        hl.notes = {};
+    }
+
+    function refreshNote(id) {
+        const marks = marksOf(id);
+        const txt = hl.notes[id];
+        marks.forEach((m, k) => {
+            m.classList.toggle('has-note', !!txt);
+            m.classList.toggle('note-end', !!txt && k === marks.length - 1);
+            if (txt) m.title = txt; else m.removeAttribute('title');
+        });
+    }
+
+    function place(el, x, y) {
+        el.style.display = 'block';
+        const w = el.offsetWidth, h = el.offsetHeight;
+        el.style.left = Math.max(6, Math.min(x - w / 2, innerWidth - w - 6)) + 'px';
+        el.style.top = Math.max(6, Math.min(y + h > innerHeight - 6 ? y - h - 30 : y, innerHeight - h - 6)) + 'px';
+    }
+
+    function showMenu(x, y, mode) {
+        hlMenu.innerHTML = mode === 'new'
+            ? `<button data-a="hl">Highlight</button><button data-a="note">Notes</button>`
+            : `<button data-a="note">${hl.notes[activeId] ? 'Edit note' : 'Notes'}</button><button data-a="clear">Clear</button><button data-a="clearall">Clear all</button>`;
+        place(hlMenu, x, y);
+    }
+    const hideMenu = () => { hlMenu.style.display = 'none'; };
+    const hideNote = () => { notePop.style.display = 'none'; noteId = null; };
+
+    function openNote(id) {
+        noteId = id;
+        const marks = marksOf(id);
+        if (!marks.length) return;
+        const quote = [...marks].map(m => m.textContent).join(' ');
+        document.getElementById('npQuote').textContent = '"' + (quote.length > 90 ? quote.slice(0, 90) + '…' : quote) + '"';
+        document.getElementById('npText').value = hl.notes[id] || '';
+        const r = marks[marks.length - 1].getBoundingClientRect();
+        place(notePop, r.left + r.width / 2, r.bottom + 8);
+        document.getElementById('npText').focus();
+    }
+
+    function handlePointer(e) {
+        if (e.target.closest && e.target.closest('.hl-menu, .note-pop')) return false;
+        const sel = getSelection();
+        if (sel.rangeCount && !sel.isCollapsed) {
+            const range = sel.getRangeAt(0);
+            const r1 = hlRoot(range.startContainer), r2 = hlRoot(range.endContainer);
+            if (r1 && r1 === r2 && range.toString().trim()) {
+                pendingRange = range.cloneRange();
+                const rects = [...range.getClientRects()].filter(r => r.width > 0 && r.bottom > 0 && r.top < innerHeight);
+                const rect = rects.length ? rects[rects.length - 1] : range.getBoundingClientRect();
+                const x = e.clientX ?? rect.right, y = e.clientY != null ? Math.max(e.clientY, rect.bottom) : rect.bottom;
+                showMenu(x, Math.min(y, innerHeight - 10) + 8, 'new');
+                return true;
+            }
+        }
+        const mark = e.target.closest && e.target.closest('mark.hl');
+        if (mark) {
+            activeId = mark.dataset.id;
+            const x = e.clientX ?? mark.getBoundingClientRect().left;
+            const y = e.clientY ?? mark.getBoundingClientRect().bottom;
+            showMenu(x, y + 12, 'existing');
+            return true;
+        }
+        hideMenu();
+        return false;
+    }
+
+    document.addEventListener('mouseup', e => setTimeout(() => handlePointer(e), 0));
+    document.addEventListener('touchend', e => setTimeout(() => handlePointer({
+        target: e.target,
+        clientX: e.changedTouches[0]?.clientX,
+        clientY: e.changedTouches[0]?.clientY
+    }), 250));
+    document.addEventListener('contextmenu', e => {
+        const inMark = e.target.closest && e.target.closest('mark.hl');
+        const sel = getSelection();
+        if (inMark || (!sel.isCollapsed && hlRoot(sel.anchorNode))) e.preventDefault();
+    });
+    document.addEventListener('mousedown', e => {
+        if (!e.target.closest('.note-pop') && notePop.style.display === 'block') hideNote();
+    });
+
+    hlMenu.addEventListener('mousedown', e => e.preventDefault());
+    hlMenu.addEventListener('click', e => {
+        const a = e.target.dataset.a;
+        if (!a) return;
+        if (a === 'hl' || (a === 'note' && pendingRange && hlMenu.querySelector('[data-a="hl"]'))) {
+            const id = 'h' + (++hl.seq);
+            if (wrapRange(pendingRange, id)) {
+                getSelection().removeAllRanges();
+                if (a === 'note') { hideMenu(); openNote(id); return; }
+            }
+        } else if (a === 'note') {
+            hideMenu(); openNote(activeId); return;
+        } else if (a === 'clear') {
+            unwrap(activeId);
+        } else if (a === 'clearall') {
+            clearAllHighlights();
+        }
+        pendingRange = null;
+        hideMenu();
+    });
+
+    document.getElementById('npSave').addEventListener('click', () => {
+        const t = document.getElementById('npText').value.trim();
+        if (t) hl.notes[noteId] = t; else delete hl.notes[noteId];
+        refreshNote(noteId);
+        hideNote();
+    });
+    document.getElementById('npDelete').addEventListener('click', () => {
+        delete hl.notes[noteId];
+        refreshNote(noteId);
+        hideNote();
+    });
+    document.getElementById('npCancel').addEventListener('click', hideNote);
+    document.querySelectorAll('.reading-panel, .quiz-panel').forEach(p => p.addEventListener('scroll', () => { hideMenu(); hideNote(); }));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') { hideMenu(); hideNote(); } });
+
+    // ---------- TỪ VỰNG ----------
+    const vocabulary = [
+        { w:"propose", en:"to suggest an idea or plan for others to consider", lvl:"b2", ipa:"/prəˈpəʊz/", vn:"đề xuất, đề nghị", syn:"suggest, put forward, advance", context:"Havighurst proposed that stages..." },
+        { w:"in terms of", en:"with regard to a particular aspect", lvl:"b2", ipa:"/ɪn tɜːmz əv/", vn:"xét về mặt, về phương diện", syn:"regarding, concerning, with respect to", context:"thought of in terms of developmental tasks" },
+        { w:"transition", en:"the process of changing from one state to another", lvl:"b2", ipa:"/trænˈzɪʃən/", vn:"sự chuyển tiếp", syn:"changeover, shift, passage", context:"normal transition" },
+        { w:"identified", en:"recognised and named", lvl:"b2", ipa:"/aɪˈdentɪfaɪd/", vn:"xác định, nhận ra", syn:"recognized, pinpointed, detected", context:"He identified ten tasks" },
+        { w:"associated with", en:"connected or linked with", lvl:"b2", ipa:"/əˈsəʊʃieɪtɪd wɪð/", vn:"liên quan đến", syn:"linked to, connected with", context:"associated with adolescent transition" },
+        { w:"adolescent", en:"a young person developing into an adult", lvl:"b2", ipa:"/ˌædəˈlesnt/", vn:"thanh thiếu niên", syn:"teenager, youth", context:"adolescent transition" },
+        { w:"progress", en:"to move forward or develop", lvl:"b2", ipa:"/prəˈɡres/", vn:"tiến triển", syn:"advance, proceed, move on", context:"progress through tasks" },
+        { w:"separately", en:"one at a time, not together", lvl:"b2", ipa:"/ˈseprətli/", vn:"riêng rẽ", syn:"individually, independently", context:"not progress separately" },
+        { w:"undergo", en:"to experience or go through a change", lvl:"b2", ipa:"/ˌʌndəˈɡəʊ/", vn:"trải qua", syn:"experience, go through", context:"undergo profound changes" },
+        { w:"profound", en:"very great or intense", lvl:"c1", ipa:"/prəˈfaʊnd/", vn:"sâu sắc", syn:"deep, intense, extreme", context:"profound physical changes" },
+        { w:"adolescence", en:"the period between childhood and adulthood", lvl:"b2", ipa:"/ˌædəˈlesns/", vn:"tuổi vị thành niên", syn:"teenage years, puberty", context:"early adolescence" },
+        { w:"puberty", en:"the stage when the body becomes physically mature", lvl:"b2", ipa:"/ˈpjuːbəti/", vn:"tuổi dậy thì", syn:"pubescence", context:"Puberty is marked by rapid growth" },
+        { w:"marked", en:"clearly noticeable; characterised by", lvl:"b2", ipa:"/mɑːkt/", vn:"được đánh dấu, rõ rệt", syn:"noticeable, pronounced", context:"marked by rapid growth" },
+        { w:"rapid", en:"happening very quickly", lvl:"b2", ipa:"/ˈræpɪd/", vn:"nhanh chóng", syn:"fast, swift, speedy", context:"sudden rapid growth" },
+        { w:"emergence", en:"the process of appearing or coming into existence", lvl:"c1", ipa:"/ɪˈmɜːdʒəns/", vn:"sự nổi lên", syn:"appearance, arrival", context:"emergence of physical traits" },
+        { w:"accentuation", en:"the act of making something more noticeable", lvl:"c1", ipa:"/əkˌsentʃuˈeɪʃən/", vn:"sự nhấn mạnh", syn:"emphasis, highlighting", context:"accentuation of traits" },
+        { w:"trait", en:"a distinguishing quality or characteristic", lvl:"b2", ipa:"/treɪt/", vn:"đặc điểm", syn:"characteristic, feature", context:"physical traits" },
+        { w:"conscious", en:"aware of and concerned about something", lvl:"b2", ipa:"/ˈkɒnʃəs/", vn:"có ý thức", syn:"aware, mindful", context:"body-conscious" },
+        { w:"spurt", en:"a sudden short burst of growth or activity", lvl:"b2", ipa:"/spɜːt/", vn:"sự tăng vọt", syn:"surge, burst", context:"sudden spurt" },
+        { w:"dominated", en:"strongly controlled or influenced", lvl:"b2", ipa:"/ˈdɒmɪneɪtɪd/", vn:"bị chi phối", syn:"controlled, governed", context:"thinking is dominated" },
+        { w:"concrete", en:"real and physical rather than abstract", lvl:"b2", ipa:"/ˈkɒŋkriːt/", vn:"cụ thể", syn:"specific, tangible", context:"concrete example" },
+        { w:"constrained", en:"limited or restricted", lvl:"b2", ipa:"/kənˈstreɪnd/", vn:"bị giới hạn", syn:"restricted, confined", context:"constrained to what is real" },
+        { w:"abstract", en:"based on ideas rather than physical things", lvl:"b2", ipa:"/ˈæbstrækt/", vn:"trừu tượng", syn:"theoretical, conceptual", context:"abstract thinking" },
+        { w:"accelerate", en:"to happen faster", lvl:"b2", ipa:"/əkˈseləreɪt/", vn:"tăng tốc", syn:"speed up, quicken", context:"accelerates during adolescence" },
+        { w:"curricula", en:"the subjects included in a course of study", lvl:"c1", ipa:"/kəˈrɪkjʊlə/", vn:"chương trình học", syn:"syllabi, programs", context:"school curricula" },
+        { w:"dominate", en:"to have the strongest influence on", lvl:"b2", ipa:"/ˈdɒmɪneɪt/", vn:"chi phối", syn:"control, prevail", context:"curricula are dominated" },
+        { w:"regardless of", en:"without being affected by", lvl:"b2", ipa:"/rɪˈɡɑːdləs əv/", vn:"bất kể", syn:"irrespective of, despite", context:"regardless of whether" },
+        { w:"intellectual", en:"relating to the ability to think and understand", lvl:"b2", ipa:"/ˌɪntəˈlektʃuəl/", vn:"thuộc trí tuệ", syn:"mental, cognitive", context:"intellectual transition" },
+        { w:"prior to", en:"before", lvl:"b2", ipa:"/ˈpraɪər tə/", vn:"trước khi", syn:"preceding, earlier than", context:"prior to achievement" },
+        { w:"frustrating", en:"causing annoyance because you cannot achieve something", lvl:"b2", ipa:"/frʌˈstreɪtɪŋ/", vn:"gây bực mình", syn:"annoying, discouraging", context:"may be frustrating" },
+        { w:"adopt", en:"to start to use or follow", lvl:"b2", ipa:"/əˈdɒpt/", vn:"chấp nhận", syn:"embrace, take on", context:"adopt values" },
+        { w:"integrated", en:"combined into a unified whole", lvl:"b2", ipa:"/ˈɪntɪɡreɪtɪd/", vn:"hợp nhất", syn:"combined, unified", context:"integrated set of values" },
+        { w:"morals", en:"standards of right and wrong behaviour", lvl:"b2", ipa:"/ˈmɒrəlz/", vn:"đạo đức", syn:"ethics, principles", context:"values and morals" },
+        { w:"Eventually", en:"in the end, after some time", lvl:"b2", ipa:"/ɪˈventʃuəli/", vn:"cuối cùng", syn:"ultimately, finally", context:"Eventually the adolescent" },
+        { w:"reconcile", en:"to make two different ideas fit together", lvl:"c1", ipa:"/ˈrekənsaɪl/", vn:"dung hòa", syn:"harmonize, resolve", context:"reconcile differences" },
+        { w:"a personal ideology", en:"an individual's own system of beliefs", lvl:"c1", ipa:"/ə ˈpɜːsənl ˌaɪdiˈɒlədʒi/", vn:"hệ tư tưởng cá nhân", syn:"individual belief system", context:"into a personal ideology" },
+        { w:"verbal", en:"relating to words and speech", lvl:"b2", ipa:"/ˈvɜːbəl/", vn:"bằng lời nói", syn:"spoken, oral", context:"verbal skills" },
+        { w:"adequate", en:"good or enough for a purpose", lvl:"b2", ipa:"/ˈædɪkwət/", vn:"đầy đủ", syn:"sufficient, enough", context:"no longer adequate" },
+        { w:"conceptual development", en:"growth in the ability to form ideas and concepts", lvl:"b2", ipa:"/kənˈseptʃuəl dɪˈveləpmənt/", vn:"phát triển khái niệm", syn:"abstract thinking growth", context:"conceptual development may outstrip" },
+        { w:"outstrip", en:"to develop faster than; exceed", lvl:"c1", ipa:"/aʊtˈstrɪp/", vn:"vượt quá", syn:"exceed, surpass", context:"outstrip verbal development" },
+        { w:"competent", en:"having the necessary ability", lvl:"b2", ipa:"/ˈkɒmpɪtənt/", vn:"có năng lực", syn:"capable, skilled", context:"appear less competent" },
+        { w:"vocational", en:"relating to a job or career", lvl:"c1", ipa:"/vəʊˈkeɪʃənəl/", vn:"thuộc nghề nghiệp", syn:"career, occupational", context:"vocational goals" },
+        { w:"autonomy", en:"the freedom to make your own decisions", lvl:"c1", ipa:"/ɔːˈtɒnəmi/", vn:"quyền tự chủ", syn:"independence, self-rule", context:"implies autonomy" },
+        { w:"attempt", en:"an effort to do something", lvl:"b2", ipa:"/əˈtempt/", vn:"nỗ lực", syn:"effort, try", context:"in an attempt to assert" },
+        { w:"assert", en:"to state or show something firmly", lvl:"b2", ipa:"/əˈsɜːt/", vn:"khẳng định", syn:"declare, affirm", context:"assert their need" },
+        { w:"hostility", en:"unfriendly or aggressive behaviour", lvl:"c1", ipa:"/hɒˈstɪləti/", vn:"sự thù địch", syn:"antagonism, aggression", context:"respond with hostility" },
+        { w:"conformity to", en:"behaving in the same way as a group", lvl:"c1", ipa:"/kənˈfɔːməti tuː/", vn:"sự tuân thủ", syn:"compliance with", context:"conformity to peers" },
+        { w:"pressing", en:"urgent and important", lvl:"b2", ipa:"/ˈpresɪŋ/", vn:"cấp bách", syn:"urgent, critical", context:"seem pressing" },
+        { w:"peer approval", en:"acceptance by people of the same age", lvl:"b2", ipa:"/pɪər əˈpruːvl/", vn:"sự chấp nhận của bạn bè", syn:"social acceptance", context:"need for peer approval" },
+        { w:"diminished", en:"reduced in size or importance", lvl:"b2", ipa:"/dɪˈmɪnɪʃt/", vn:"giảm sút", syn:"decreased, reduced", context:"has diminished" },
+        { w:"pervasive", en:"present everywhere; widespread", lvl:"c1", ipa:"/pəˈveɪsɪv/", vn:"lan tỏa", syn:"widespread, ubiquitous", context:"behaviours are pervasive" },
+        { w:"cognitive", en:"relating to thinking, understanding and learning", lvl:"c1", ipa:"/ˈkɒɡ.nə.tɪv/", vn:"thuộc nhận thức", syn:"mental, intellectual", context:"increased cognitive demands at school" }
+    ];
+
+    const tbodyVocab = document.getElementById("vocab-table-body");
+    tbodyVocab.innerHTML = vocabulary.map(item =>
+        `<tr><td><b style="color:var(--${item.lvl}-color)">${item.w}</b><span class="level-badge" style="background:var(--${item.lvl}-color)">${item.lvl.toUpperCase()}</span></td><td><i>${item.ipa}</i></td><td><b>${item.vn}</b></td><td>${item.syn}</td></tr>`
+    ).join('');
+
+    let activeTooltip = null, hideTimeout = null;
+    function getTooltipContent(wordKey) {
+        const e = vocabulary.find(v => v.w.toLowerCase() === wordKey.toLowerCase());
+        return e
+            ? `<b>${e.w} (${e.lvl.toUpperCase()})</b><i>${e.ipa}</i><br>🇬🇧 ${e.en}<br>🇻🇳 ${e.vn}<div class="synonym">🔁 Synonyms: ${e.syn}</div>${e.context ? `<div class="context-note">📌 Example: ${e.context}</div>` : ''}`
+            : `<b>${wordKey}</b>Meaning: (not found)`;
+    }
+    function showTooltip(e) {
+        const target = e.currentTarget, word = target.dataset.word;
+        if (!word || hlMenu.style.display === 'block') return;
+        clearTimeout(hideTimeout);
+        if (activeTooltip) activeTooltip.remove();
+        const div = document.createElement('div');
+        div.className = 'dynamic-tooltip';
+        div.innerHTML = getTooltipContent(word);
+        document.body.appendChild(div);
+        const r = target.getBoundingClientRect(), t = div.getBoundingClientRect();
+        let top = r.top - t.height - 10, left = r.left + r.width / 2 - t.width / 2;
+        if (top < 10) top = r.bottom + 10;
+        left = Math.max(10, Math.min(left, innerWidth - t.width - 10));
+        div.style.top = top + 'px'; div.style.left = left + 'px';
+        activeTooltip = div;
+    }
+    function hideTooltip() {
+        clearTimeout(hideTimeout);
+        hideTimeout = setTimeout(() => { if (activeTooltip) { activeTooltip.remove(); activeTooltip = null; } }, 120);
+    }
+    document.querySelectorAll('.v').forEach(el => {
+        el.addEventListener('mouseenter', showTooltip);
+        el.addEventListener('mouseleave', hideTooltip);
+        el.addEventListener('click', () => {
+            if (!getSelection().isCollapsed || !('speechSynthesis' in window)) return;
+            speechSynthesis.cancel();
+            const u = new SpeechSynthesisUtterance(el.dataset.word);
+            u.lang = 'en-GB';
+            speechSynthesis.speak(u);
+        });
+    });
+
+    document.getElementById('resetQuizBtn').addEventListener('click', resetAll);
+    document.getElementById('navSubmitBtn').addEventListener('click', evaluateQuiz);
+    buildNav();
+    renderQuiz();
+</script>
+</body>
+</html>
